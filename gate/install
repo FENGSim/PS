@@ -1,0 +1,11 @@
+#cd ../geant4/
+#./install
+#cd ../root-6-40-06/
+#./install
+
+cd ../gate
+mkdir build
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=../../install/gate/ -Geant4_DIR=../../install/geant4_install/lib/cmake/Geant4 -ROOT_DIR=../../install/root-6-40-06/cmake
+make -j8
+make install
