@@ -1,7 +1,12 @@
 sudo apt -y install make gcc g++ cmake tar
 
 mkdir -p ../install/geant4_install/share/Geant4/data
-# download geant4data.tar from baidu wangpan
+read -p "Download geant4data.tar from Baidu Netdisk? (yes/no): " answer
+if [[ "${answer,,}" == "no" ]]; then
+    echo "Exiting so you can download it first."
+    exit 0
+fi
+
 cp geant4data.tar ../install/geant4_install/share/Geant4/data
 cd ../install/geant4_install/share/Geant4/data
 
