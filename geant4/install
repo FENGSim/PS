@@ -33,7 +33,7 @@ tar -zxvf G4TENDL.1.4.tar.gz
 cd ../../../../../geant4
 mkdir build
 cd build
-cmake .. -DGEANT4_INSTALL_DATA=ON -DCMAKE_INSTALL_PREFIX=../../install/geant4_install
+cmake .. -DGEANT4_INSTALL_DATA=ON -DCMAKE_INSTALL_PREFIX=$PWD/../../install/geant4_install
 make -j4
 make install
 

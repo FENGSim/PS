@@ -9,6 +9,6 @@ sudo apt -y install libgif-dev libgl2ps-dev
 
 mkdir build
 cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=../../install/root-6-40-06
+cmake .. -DCMAKE_INSTALL_PREFIX=$PWD/../../install/root-6-40-06
 make -j8
 make install 
