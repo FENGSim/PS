@@ -1,0 +1,2 @@
+find . -mindepth 1 ! -name 'install' -exec rm -rf {} +
+rm -rf ../install/root-6-40-06/

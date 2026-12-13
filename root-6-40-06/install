@@ -1,0 +1,14 @@
+rm v6-40-06.tar.gz
+rm -rf ../install/root-6-40-06/
+find . -mindepth 1 ! -name 'install' -exec rm -rf {} +
+wget https://github.com/root-project/root/archive/refs/tags/v6-40-06.tar.gz
+tar -xzf v6-40-06.tar.gz -C ./ --strip-components=1
+rm v6-40-06.tar.gz
+
+sudo apt -y install libgif-dev libgl2ps-dev 
+
+mkdir build
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=../../install/root-6-40-06
+make -j8
+make install 
